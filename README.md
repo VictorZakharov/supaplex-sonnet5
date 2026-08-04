@@ -18,6 +18,12 @@ Webpack, and Canvas2D — no game frameworks or external assets.
 
 </details>
 
+## Related Supaplex projects
+
+- [Supaplex Deepseek V4-F](https://github.com/VictorZakharov/supaplex-deepseek-v4-f)
+- [Neonplex](https://github.com/VictorZakharov/neonplex)
+- [Supaplex Luna 56](https://github.com/VictorZakharov/supaplex-luna-56)
+
 > **Disclaimer:** This is an independent, unofficial fan project. "Supaplex" and its
 > original game design belong to their respective rights holders. Nothing here reuses
 > any code or assets from the original game — every mechanic, sprite, and level is
